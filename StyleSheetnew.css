@@ -1,0 +1,351 @@
+﻿body
+{
+            background-color: white;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 13px;
+}
+.divHeaderTable
+{
+            width: 100%;
+            padding-bottom:5px;
+            display:block;
+}
+.divHeaderRow
+{
+            width: 100%; /* add extra that you want to for header column */
+            display:block;
+            height:84px;
+            background-color:Red;
+            z-index: 1000;
+            
+}
+.divHeaderColumn
+{
+            float: left;
+            width: 46%;
+            display:block;
+}
+.divTable
+{
+            width: 100%;
+            display:block;
+            padding-top:10px;
+            padding-bottom:10px;
+            padding-right:10px;
+            padding-left:10px; 
+}
+.divRow
+{
+         width: 99%; 
+         display:block;
+         padding-bottom:5px;
+}
+.divColumn
+{
+         float: left;
+         width: 24%;
+         display:block;
+}
+.inner-banner {
+    background-image: url(inner-banner-2.jpg);
+    width: 100%;
+    height: 400px;
+   
+ }
+ .divHeaderTableNew
+{
+            width: 100%;
+            padding-bottom:5px;
+            display:block;
+}
+table {
+    border: thin none Gray;
+    border-spacing: 2px;
+    border-collapse:collapse;
+    width: 754px;
+}
+
+.divHeaderTableNew1
+{
+            width: 89%;
+            padding-bottom:5px;
+            display:block;
+            height: 1px;
+}
+.home-icon {
+    font-size: 20px;
+    background-color:ActiveBorder;
+    font-weight:bold;
+    color : Maroon;
+}
+.buttonClass
+{
+    font-size: 11px;
+    font-weight: bold;
+    font-family:  Arial;
+    color: #ffffff;
+    cursor: pointer;  
+    min-width: 54px;
+    height: 24px; 
+    white-space: nowrap;
+    outline: 0 none;
+    padding: 0 10px 2px;
+    text-align: center;
+    border-radius: 2px 2px 2px 2px;
+    border: 1px solid #4980C1; 
+    background: -webkit-gradient(linear, left top, left bottom, from(#5384BE), to(#4386D7));
+    
+}
+.buttonClassReply
+{
+    font-size: 11px;
+    font-weight: bold;
+    font-family:  Arial;
+    color: #ffffff;
+    cursor: pointer;  
+    min-width: 54px;
+    height: 24px; 
+    white-space: nowrap;
+    outline: 0 none;
+    padding: 0 10px 2px;
+    text-align: center;
+    border-radius: 2px 2px 2px 2px;
+    border: 1px solid #8d12eb; 
+    background: -webkit-gradient(linear, left top, left bottom, from(#8d12eb), to(#8d12eb));
+    
+}
+.contentAccordion
+{
+    min-width: 54px;
+    height: 24px; 
+    white-space: nowrap;
+    outline: 0 none;
+    padding: 0 10px 2px;
+    padding-left:50px;
+    text-align: left;
+    border: 1px solid #BEBEBE;
+    border-radius: 2px 2px 2px 2px;
+    background: -webkit-gradient(linear, left top, left bottom, from(#ffffff), to(#ffffff)) 
+}
+
+.headerAccordion
+{
+   background: -webkit-gradient(linear, left top, left bottom, from(#ffffff), to(#ffffff)); 
+    -webkit-font-smoothing: antialiased;
+   box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.45);
+    padding: 10px 0;
+    margin: 10px 0;
+    text-align: left;
+    border: 1px solid #BEBEBE;
+    padding-left: 4px;
+    cursor: pointer;
+ }
+ .anchorclass
+ {
+     color : #000000;
+     text-decoration : underline;
+     font-size:19px;
+ }
+ .headerAccordion h4 {
+    color: #303030;
+    border-left: 3px solid #26a2de;
+    padding-left: 30px;
+}
+.replyclass 
+{
+    width: 97%;
+    padding-bottom: 5px;
+    display: block;
+    height: 19px;
+    text-align: center;
+    background-color: lavenderblush;
+}
+.acc-head {
+	box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.45);
+	margin: 40PX 0;
+	cursor: pointer;
+}
+.acc-head h4 {
+	color: #303030;
+	border-left: 3px solid #26a2de;
+	padding-left: 30px;
+	display: inline-block;
+}
+.acc-head h4:hover {
+	color: #26a2de;
+}
+.acc-head span {
+	float: right;
+	background-color: #3f393a;
+	font-weight: 100;
+	font-size: 12px;
+	padding: 9px;
+	color: #fff;
+	position: relative;
+	top: -5px;
+}
+.acc-head a{
+	color: #303030;
+	text-decoration: inherit;
+	display: inline-block;
+}
+.menu
+{
+    padding: 4px 0px -2px 8px;
+    text-decoration: none;
+}
+
+.menu ul
+{
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+    width: auto;
+    z-index:11;
+    text-decoration: none;
+}
+
+.menu ul li a, .menu ul li a:visited
+{
+    background-color: #E3B8E3;
+    border: 0px #636563 solid;
+    color: #000000;
+    display: block;
+    line-height: 1.35em;
+    padding: 2px 8px;
+    text-decoration:none;
+    white-space: nowrap;
+    /*font-family: "Segoe UI Light";*/
+    font-family : 'Segoe UI', Frutiger, 'Frutiger Linotype', 'Dejavu Sans', 'Helvetica Neue', Arial, sans-serif;
+    font-size: x-large;
+    font-weight:bold;
+   /* font-weight :bolder ;*/
+    z-index:11;
+}
+
+#HyperLink16,  #HyperLink1, #HyperLink2, #HyperLink3, #HyperLink4, #HyperLink5, #HyperLink6, #HyperLink7, #HyperLink8, #HyperLink9, #HyperLink10, #HyperLink11, #HyperLink12, #HyperLink13, #HyperLink14, #HyperLink15, #HyperLink16, #HyperLink17, #HyperLink18, #HyperLink19, #HyperLink20
+{
+  text-decoration: none;
+  color:White;
+  
+}
+
+
+.menu ul li a:hover
+{
+    background-color: #E3B8E3;
+    color:#55c0ff;
+    text-decoration: none;
+   /*  font-family: "Segoe UI Light";*/
+   font-family : 'Segoe UI', Frutiger, 'Frutiger Linotype', 'Dejavu Sans', 'Helvetica Neue', Arial, sans-serif;
+}
+
+.menu ul li a:active
+{
+    background-color: #000000;
+    color: #FF5555;
+    text-decoration: none;
+    /* font-family: "Segoe UI Light";*/
+    font-family : 'Segoe UI', Frutiger, 'Frutiger Linotype', 'Dejavu Sans', 'Helvetica Neue', Arial, sans-serif;
+}
+.menuLable
+{
+    background-color: brown;
+    border: 0px #636563 solid;
+    color: #FFFFFF;
+    display: block;
+    line-height: 1.35em;
+    padding: 2px 8px;
+    text-decoration:none;
+    white-space: nowrap;
+    /*font-family: "Segoe UI Light";*/
+    font-family : 'Segoe UI', Frutiger, 'Frutiger Linotype', 'Dejavu Sans', 'Helvetica Neue', Arial, sans-serif;
+    font-size: 1em;
+   /* font-weight :bolder ;*/
+    z-index:11;
+    width: 207px;
+    text-align: left;
+}
+.aclass
+ {
+     color : #4585D3;
+     text-decoration : underline;
+     font-size:13px;
+ }
+ .style1
+    {
+            width: 213px;
+    }
+ .question
+ {
+    color: #8A2BE2;
+    text-decoration: underline;
+    font-size: 17px;
+    font-weight:bold;
+    font-family : 'Segoe UI', Frutiger, 'Frutiger Linotype', 'Dejavu Sans', 'Helvetica Neue', Arial, sans-serif;
+ }
+ .question a: hover
+{
+   color:Aqua;
+   text-decoration: underline;
+   font-size: 17px;
+   font-weight:bold;
+   font-family : 'Segoe UI', Frutiger, 'Frutiger Linotype', 'Dejavu Sans', 'Helvetica Neue', Arial, sans-serif;
+}
+.tableclass
+{
+    border: thin none Gray;
+    border-spacing: 2px;
+    border-collapse:collapse;
+    width: 565px;
+}
+
+.tableReply {
+    border: thin none Gray;
+    border-spacing: 2px;
+    border-collapse:collapse;
+    width: 950px;
+    
+}
+
+.tablereplies {
+    border: thin none Gray;
+    border-spacing: 2px;
+    border-collapse:collapse;
+    width: 920px;
+    
+}
+.aloginclass
+ {
+     color : #8A2BE2;
+     text-decoration : underline;
+     font-size:large;
+     font-weight: bold;
+ }
+ .aloginclass a:hover
+ {
+     color : deepskyblue;
+     text-decoration : underline;
+     font-size:large;
+     font-weight: bold;
+ }
+ .tablelogin {
+    border: thin none Gray;
+    border-spacing: 2px;
+    border-collapse:collapse;
+    width: 1291px;
+}
+.ahelpclass
+ {
+     color : blue;
+     text-decoration : underline;
+     font-size:large;
+     font-weight: bold;
+ }
+ .ahelpclass a:hover
+ {
+     color : ThreeDDarkShadow;
+     text-decoration : underline;
+     font-size:large;
+     font-weight: bold;
+ }
